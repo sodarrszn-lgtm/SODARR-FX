@@ -1,0 +1,1 @@
+SODAR FX source project. Copyright belongs to its project owner. Third-party dependencies retain their own licenses. This software is educational and demo-only. No profitability, financial or execution guarantees are made.

@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "SODAR FX",
+    "slug": "sodar-fx",
+    "scheme": "sodarfx",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sodarrszn.sodarfx"
+    },
+    "android": {
+      "package": "com.sodarrszn.sodarfx",
+      "adaptiveIcon": {
+        "backgroundColor": "#07110F"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "SODAR FX",
+      "shortName": "SODAR FX",
+      "themeColor": "#07110F"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-secure-store",
+        {
+          "faceIDPermission": "Allow SODAR FX to protect your Deriv demo connection."
+        }
+      ]
+    ]
+  }
+}
